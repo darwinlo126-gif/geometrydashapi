@@ -1,0 +1,14 @@
+{
+  "name": "geometrydash-api",
+  "version": "1.0.0",
+  "description": "API REST en JavaScript (Node.js + MySQL) para registro, login y récords de Geometry Dash ADSO",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
